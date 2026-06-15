@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "vibe-browser": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@vibebrowser/mcp@latest",
+        "start"
+      ]
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "vibe-browser",
+  "version": "0.1.0",
+  "description": "Codex plugin wrapper for @vibebrowser/mcp — drive your real, logged-in Chrome from Codex through the Vibe extension and relay.",
+  "author": {
+    "name": "VibeTechnologies",
+    "url": "https://github.com/VibeTechnologies"
+  },
+  "homepage": "https://github.com/VibeTechnologies/vibe-browser-codex-plugin",
+  "repository": "https://github.com/VibeTechnologies/vibe-browser-codex-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "vibe-browser",
+    "vibebrowser",
+    "codex-plugin",
+    "mcp",
+    "browser-automation",
+    "chrome-automation",
+    "real-browser",
+    "ai-agent"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Vibe Browser",
+    "shortDescription": "Control your real Chrome from Codex via the Vibe extension",
+    "longDescription": "Wraps @vibebrowser/mcp as a Codex plugin so Codex can drive your real, already-logged-in Chrome through the Vibe browser extension and relay — navigate, snapshot the accessibility tree, click, type, and screenshot live pages with one install. Unlike headless drivers it reuses your real profile and sessions, and multiple agents can share one browser through the relay.",
+    "developerName": "VibeTechnologies",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/VibeTechnologies/vibe-browser-codex-plugin",
+    "privacyPolicyURL": "https://vibebrowser.app/privacy",
+    "termsOfServiceURL": "https://vibebrowser.app/terms",
+    "defaultPrompt": "Open the current page in my real Chrome, take an accessibility snapshot, and help me complete the task end to end.",
+    "brandColor": "#7C3AED",
+    "composerIcon": "./assets/vibe-browser.svg",
+    "logo": "./assets/vibe-browser.svg"
+  }
+}

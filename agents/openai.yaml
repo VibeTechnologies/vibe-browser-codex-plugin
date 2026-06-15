@@ -1,0 +1,8 @@
+interface:
+  display_name: "Vibe Browser"
+  short_description: "Control your real Chrome from Codex via the Vibe extension"
+  brand_color: "#7C3AED"
+  default_prompt: "Open the current page in my real Chrome, take an accessibility snapshot, and help me complete the task end to end."
+
+policy:
+  allow_implicit_invocation: true
